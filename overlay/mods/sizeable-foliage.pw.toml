@@ -1,0 +1,13 @@
+name = "Sizeable Foliage"
+filename = "sizeable_foliage-neoforge-1.21.1-1.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "31726f917fd25a99bd30d1bd7625aab65d42e58b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9722094
+project-id = 1601832
