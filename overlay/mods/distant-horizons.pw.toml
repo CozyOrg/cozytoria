@@ -1,13 +1,13 @@
 name = "Distant Horizons: A Level of Detail mod"
-filename = "DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar"
+filename = "DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4357b4d19fab818780c94f0e43dad1cc931634b2"
+hash = "796018fcae060183766e11ae803f8064c722b9e3"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9004764
+file-id = 10567583
 project-id = 508933
